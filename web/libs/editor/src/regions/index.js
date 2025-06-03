@@ -6,7 +6,9 @@ import { ParagraphsRegionModel } from "./ParagraphsRegion";
 import { TimeSeriesRegionModel } from "./TimeSeriesRegion";
 import { HtxKeyPoint, KeyPointRegionModel } from "./KeyPointRegion";
 import { PolygonPoint, PolygonPointView } from "./PolygonPoint";
+import { Polygon3DPoint, Polygon3DPointView } from "./Polygon3DPoint";
 import { HtxPolygon, PolygonRegionModel } from "./PolygonRegion";
+import { HtxPolygon3D, Polygon3DRegionModel } from "./Polygon3DRegion";
 import { HtxRectangle, RectRegionModel } from "./RectRegion";
 import { EllipseRegionModel, HtxEllipse } from "./EllipseRegion";
 import { HtxTextAreaRegion, TextAreaRegionModel } from "./TextAreaRegion";
@@ -21,6 +23,7 @@ const AllRegionsType = types.union(
   TimeSeriesRegionModel,
   KeyPointRegionModel,
   PolygonRegionModel,
+  Polygon3DRegionModel,
   RectRegionModel,
   TextAreaRegionModel,
   RichTextRegionModel,
@@ -39,6 +42,7 @@ export {
   HtxEllipse,
   HtxKeyPoint,
   HtxPolygon,
+  HtxPolygon3D,
   HtxRectangle,
   HtxTextAreaRegion,
   RichTextRegionModel,
@@ -46,8 +50,11 @@ export {
   TimeSeriesRegionModel,
   KeyPointRegionModel,
   PolygonPoint,
+  Polygon3DPoint,
   PolygonPointView,
+  Polygon3DPointView,
   PolygonRegionModel,
+  Polygon3DRegionModel,
   RectRegionModel,
   TextAreaRegionModel,
   TimelineRegionModel,

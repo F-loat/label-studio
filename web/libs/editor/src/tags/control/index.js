@@ -23,7 +23,9 @@ import { KeyPointLabelsModel } from "./KeyPointLabels";
 import { KeyPointModel } from "./KeyPoint";
 import { MagicWandModel } from "./MagicWand";
 import { PolygonLabelsModel } from "./PolygonLabels";
+import { Polygon3DLabelsModel } from "./Polygon3DLabels";
 import { PolygonModel } from "./Polygon";
+import { Polygon3DModel } from "./Polygon3D";
 import { RectangleLabelsModel } from "./RectangleLabels";
 import { RectangleModel } from "./Rectangle";
 
@@ -55,6 +57,8 @@ export {
   MagicWandModel,
   PolygonLabelsModel,
   PolygonModel,
+  Polygon3DLabelsModel,
+  Polygon3DModel,
   RectangleLabelsModel,
   RectangleModel,
   RelationsModel,

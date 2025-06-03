@@ -77,6 +77,7 @@ const Model = types
       "EllipseLabels",
       "RectangleLabels",
       "PolygonLabels",
+      "Polygon3DLabels",
       "KeyPointLabels",
       "BrushLabels",
       "HyperTextLabels",

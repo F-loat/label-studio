@@ -89,6 +89,12 @@ const NodeViews = {
     altIcon: IconPolygonToolSmart,
   }),
 
+  Polygon3DRegionModel: NodeView({
+    name: "Polygon3D",
+    icon: IconPolygonTool,
+    altIcon: IconPolygonToolSmart,
+  }),
+
   EllipseRegionModel: NodeView({
     name: "Ellipse",
     icon: IconCircleTool,
