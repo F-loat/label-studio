@@ -123,6 +123,7 @@ const Model = types
       "video",
       "videorectangle",
       "timelinelabels",
+      "pointcloud"
     ]),
   })
   .views((self) => ({

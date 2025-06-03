@@ -1,5 +1,6 @@
 import { AudioModel } from "./AudioNext";
 import { ImageModel } from "./Image";
+import { PointCloudModel } from "./PointCloud";
 import { ParagraphsModel } from "./Paragraphs";
 import { PdfModel } from "./Pdf";
 import { RichTextModel } from "./RichText";
@@ -16,6 +17,7 @@ import "./Text";
 export {
   AudioModel,
   ImageModel,
+  PointCloudModel,
   ParagraphsModel,
   TimeSeriesModel,
   RichTextModel,
